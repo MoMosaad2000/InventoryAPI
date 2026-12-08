@@ -1,0 +1,1480 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\data\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\data\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\services\\security\\securefilestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\services\\security\\securefilestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\auth\\passwordresetcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\auth\\passwordresetcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\auth\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\auth\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\auth\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\auth\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\auth\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\auth\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\auth\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\auth\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\services\\ififopricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\services\\ififopricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\services\\fifopricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\services\\fifopricingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\services\\security\\ismssender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\services\\security\\ismssender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\services\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\services\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\useractivitytrackingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\useractivitytrackingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\securityheadersmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\securityheadersmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\jwtauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\jwtauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\haspermissionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\haspermissionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\basicauthhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\basicauthhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\security\\auditloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\security\\auditloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\repositories\\auth\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\repositories\\auth\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\useractivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\useractivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\auth\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\auth\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\middlewares\\apiresponsemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\middlewares\\apiresponsemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\dtos\\maintenancereportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\dtos\\maintenancereportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\dtos\\admin\\useradmindtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\dtos\\admin\\useradmindtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\warehousescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\warehousescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\versioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\versioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\stocktransfercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\stocktransfercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\stockreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\stockreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\stockoutvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\stockoutvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\stockinvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\stockinvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\sessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\sessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\salesordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\salesordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\operationtotalcostreportcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\operationtotalcostreportcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\operationordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\operationordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\operationcostreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\operationcostreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\operationcostcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\operationcostcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\materialissuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\materialissuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\finalproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\finalproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\debugcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\debugcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\basmaaccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\basmaaccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\materialissuecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\materialissuecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\inventoryapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\inventoryapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\finalproductcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\finalproductcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\finalproudcts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\finalproudcts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\stockreportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\stockreportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\operationorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\operationorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\materialissueresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\materialissueresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\materialissueline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\materialissueline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\materialissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\materialissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\invoiceattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\invoiceattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\properties\\servicedependencies\\inventoryapi2025 - web deploy\\profile.arm.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\properties\\servicedependencies\\inventoryapi2025 - web deploy\\profile.arm.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\stocktransfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\stocktransfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\stockoutvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\stockoutvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\stockinvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\stockinvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080819_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080434_FixWarehouseStockRelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080117_ml23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713075833_FixWarehouseStocksSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713075048_CleanupWarehouseStocksSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713074330_FixWarehouseStocksPK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713072553_ml2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713071805_ml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\purchaseinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\purchaseinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\purchaseinvoiceuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\purchaseinvoiceuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\salesorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\salesorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\operationcostaggregateitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\operationcostaggregateitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\operationcostreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\operationcostreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|d:\\mmusadfolder\\inventoryapi\\inventoryapi\\inventoryapi\\models\\operationcost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A846C-6437-47AC-837E-1162BA0752CB}|InventoryAPI\\InventoryAPI.csproj|solutionrelative:inventoryapi\\models\\operationcost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713125428_InitialCreate12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713122846_InitialCreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713120730_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\PurchaseInvoiceController .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:InventoryAPI\\Controllers\\PurchaseInvoiceController .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PasswordResetCode.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\PasswordResetCode.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Auth\\PasswordResetCode.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\PasswordResetCode.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Auth\\PasswordResetCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:44:33.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SecureFileStorageService.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Security\\SecureFileStorageService.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Services\\Security\\SecureFileStorageService.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Security\\SecureFileStorageService.cs",
+              "RelativeToolTip": "InventoryAPI\\Services\\Security\\SecureFileStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:39:29.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Data\\SeedData.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Data\\SeedData.cs",
+              "RelativeToolTip": "InventoryAPI\\Data\\SeedData.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAiwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:00:54.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\User.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Auth\\User.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\User.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Auth\\User.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:14:05.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA7wDEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:52:11.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\Permission.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Auth\\Permission.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\Permission.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Auth\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:55:30.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\Role.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Auth\\Role.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\Role.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Auth\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:55:31.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RolePermission.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\RolePermission.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Auth\\RolePermission.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\RolePermission.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Auth\\RolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:14:06.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryDbContext.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Data\\InventoryDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Data\\InventoryDbContext.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Data\\InventoryDbContext.cs",
+              "RelativeToolTip": "InventoryAPI\\Data\\InventoryDbContext.cs",
+              "ViewState": "AgIAACUBAAAAAAAAAAAiwEMBAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:28:16.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Program.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Program.cs",
+              "RelativeToolTip": "InventoryAPI\\Program.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAiwJkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T14:53:26.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IFifoPricingService.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\IFifoPricingService.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Services\\IFifoPricingService.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\IFifoPricingService.cs",
+              "RelativeToolTip": "InventoryAPI\\Services\\IFifoPricingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:32:15.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FifoPricingService.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\FifoPricingService.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Services\\FifoPricingService.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\FifoPricingService.cs",
+              "RelativeToolTip": "InventoryAPI\\Services\\FifoPricingService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:32:58.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ISmsSender.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Security\\ISmsSender.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Services\\Security\\ISmsSender.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Security\\ISmsSender.cs",
+              "RelativeToolTip": "InventoryAPI\\Services\\Security\\ISmsSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:39:44.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Auth\\IAuthService.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Services\\Auth\\IAuthService.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Auth\\IAuthService.cs",
+              "RelativeToolTip": "InventoryAPI\\Services\\Auth\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:53:49.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Services\\Auth\\AuthService.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Services\\Auth\\AuthService.cs",
+              "RelativeToolTip": "InventoryAPI\\Services\\Auth\\AuthService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAM8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:53:22.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\PasswordHasher.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\PasswordHasher.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:28:36.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserActivityTrackingMiddleware.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\UserActivityTrackingMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\UserActivityTrackingMiddleware.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\UserActivityTrackingMiddleware.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\UserActivityTrackingMiddleware.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:47:08.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SecurityHeadersMiddleware.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\SecurityHeadersMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\SecurityHeadersMiddleware.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\SecurityHeadersMiddleware.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\SecurityHeadersMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:46:02.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JwtAuthenticationHandler.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\JwtAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\JwtAuthenticationHandler.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\JwtAuthenticationHandler.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\JwtAuthenticationHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:12:42.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HasPermissionAttribute.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\HasPermissionAttribute.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\HasPermissionAttribute.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\HasPermissionAttribute.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\HasPermissionAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:45:18.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:42:40.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BasicAuthHandler.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\BasicAuthHandler.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\BasicAuthHandler.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\BasicAuthHandler.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\BasicAuthHandler.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:26:34.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuditLoggingMiddleware.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\AuditLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Security\\AuditLoggingMiddleware.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Security\\AuditLoggingMiddleware.cs",
+              "RelativeToolTip": "InventoryAPI\\Security\\AuditLoggingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:12:47.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Repositories\\Auth\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Repositories\\Auth\\IUserRepository.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Repositories\\Auth\\IUserRepository.cs",
+              "RelativeToolTip": "InventoryAPI\\Repositories\\Auth\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:13:37.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserActivity.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\UserActivity.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\UserActivity.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\UserActivity.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\UserActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:59:23.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccountDTO.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\AccountDTO.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\AccountDTO.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\AccountDTO.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\AccountDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:52:34.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Account.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Account.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Account.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T11:52:17.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\AuditLog.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Auth\\AuditLog.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Auth\\AuditLog.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Auth\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:55:29.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApiResponseMiddleware.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Middlewares\\ApiResponseMiddleware.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Middlewares\\ApiResponseMiddleware.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Middlewares\\ApiResponseMiddleware.cs",
+              "RelativeToolTip": "InventoryAPI\\Middlewares\\ApiResponseMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:14:10.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MaintenanceReportDtos.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\MaintenanceReportDtos.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\DTOs\\MaintenanceReportDtos.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\MaintenanceReportDtos.cs",
+              "RelativeToolTip": "InventoryAPI\\DTOs\\MaintenanceReportDtos.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T08:14:11.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "InventoryAPI\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:55:10.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "InventoryAPI\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:54:58.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "InventoryAPI\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:54:48.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserAdminDtos.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Admin\\UserAdminDtos.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\DTOs\\Admin\\UserAdminDtos.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\DTOs\\Admin\\UserAdminDtos.cs",
+              "RelativeToolTip": "InventoryAPI\\DTOs\\Admin\\UserAdminDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:48:30.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WarehousesController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\WarehousesController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\WarehousesController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\WarehousesController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\WarehousesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T13:53:45.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "VersionController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\VersionController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\VersionController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\VersionController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\VersionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:24:00.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "StockTransferController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockTransferController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\StockTransferController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockTransferController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\StockTransferController.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAcwBsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T12:57:39.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "StockReportController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockReportController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\StockReportController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockReportController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\StockReportController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAGwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T12:18:51.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StockOutVoucherController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockOutVoucherController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\StockOutVoucherController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockOutVoucherController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\StockOutVoucherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T13:53:33.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StockInVoucherController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockInVoucherController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\StockInVoucherController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\StockInVoucherController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\StockInVoucherController.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAYwCQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T13:53:31.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SessionsController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\SessionsController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\SessionsController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\SessionsController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\SessionsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:51:06.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SalesOrderController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\SalesOrderController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\SalesOrderController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\SalesOrderController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\SalesOrderController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAIIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T13:53:30.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:50:34.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "PurchaseInvoiceController .cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\PurchaseInvoiceController .cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\PurchaseInvoiceController .cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\PurchaseInvoiceController .cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\PurchaseInvoiceController .cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAuwEkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:53:30.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAwJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:28:44.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OperationTotalCostReportController .cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationTotalCostReportController .cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\OperationTotalCostReportController .cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationTotalCostReportController .cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\OperationTotalCostReportController .cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwIgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T07:37:08.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OperationOrderController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationOrderController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\OperationOrderController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationOrderController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\OperationOrderController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T12:52:23.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "OperationCostReportController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationCostReportController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\OperationCostReportController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationCostReportController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\OperationCostReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:22:36.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "OperationCostController .cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationCostController .cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\OperationCostController .cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\OperationCostController .cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\OperationCostController .cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T09:01:24.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MaterialIssuesController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\MaterialIssuesController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\MaterialIssuesController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\MaterialIssuesController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\MaterialIssuesController.cs",
+              "ViewState": "AgIAANUBAAAAAAAAAAAAwOMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:26:21.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FinalProductController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\FinalProductController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\FinalProductController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\FinalProductController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\FinalProductController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAQwKgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T14:36:50.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DebugController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\DebugController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\DebugController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\DebugController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\DebugController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:50:00.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:21:30.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:21:31.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BasmaAccountsController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\BasmaAccountsController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\BasmaAccountsController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\BasmaAccountsController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\BasmaAccountsController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAiwFEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:16:21.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwEIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:51:37.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "InventoryAPI\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T08:00:47.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\UserSession.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\UserSession.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\UserSession.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:59:47.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "InventoryAPI\\appsettings.json",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\appsettings.json",
+              "RelativeToolTip": "InventoryAPI\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-13T13:02:17.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\RefreshToken.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T07:58:15.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "InventoryAPI.csproj",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\InventoryAPI.csproj",
+              "RelativeDocumentMoniker": "InventoryAPI\\InventoryAPI.csproj",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\InventoryAPI.csproj",
+              "RelativeToolTip": "InventoryAPI\\InventoryAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-31T15:31:44.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MaterialIssueCreateDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssueCreateDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\MaterialIssueCreateDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssueCreateDto.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\MaterialIssueCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:23:01.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FinalProductCreateDTO.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\FinalProductCreateDTO.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\FinalProductCreateDTO.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\FinalProductCreateDTO.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\FinalProductCreateDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA0wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T08:04:04.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FinalProudcts.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\FinalProudcts.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\FinalProudcts.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\FinalProudcts.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\FinalProudcts.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T07:56:37.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "StockReportItem.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockReportItem.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\StockReportItem.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockReportItem.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\StockReportItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T12:19:24.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "OperationOrders.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationOrders.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\OperationOrders.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationOrders.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\OperationOrders.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA6wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:00:30.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MaterialIssueLine.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssueLine.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\MaterialIssueLine.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssueLine.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\MaterialIssueLine.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:22:16.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "MaterialIssue.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssue.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\MaterialIssue.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssue.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\MaterialIssue.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:21:33.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "MaterialIssueResponseDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssueResponseDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\MaterialIssueResponseDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\MaterialIssueResponseDto.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\MaterialIssueResponseDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA4wC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:23:46.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "InvoiceAttachment.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\InvoiceAttachment.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\InvoiceAttachment.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\InvoiceAttachment.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\InvoiceAttachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:21:17.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\Product.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\Product.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\Product.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T12:41:18.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "InventoryAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "InventoryAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T21:09:38.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "profile.arm.json",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Properties\\ServiceDependencies\\InventoryAPI2025 - Web Deploy\\profile.arm.json",
+              "RelativeDocumentMoniker": "InventoryAPI\\Properties\\ServiceDependencies\\InventoryAPI2025 - Web Deploy\\profile.arm.json",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Properties\\ServiceDependencies\\InventoryAPI2025 - Web Deploy\\profile.arm.json",
+              "RelativeToolTip": "InventoryAPI\\Properties\\ServiceDependencies\\InventoryAPI2025 - Web Deploy\\profile.arm.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T16:25:55.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "StockTransfer.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockTransfer.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\StockTransfer.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockTransfer.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\StockTransfer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA9wCEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T06:34:46.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "StockOutVoucher.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockOutVoucher.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\StockOutVoucher.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockOutVoucher.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\StockOutVoucher.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA3wEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T13:52:55.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "StockInVoucher.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockInVoucher.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\StockInVoucher.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\StockInVoucher.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\StockInVoucher.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T13:52:32.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "20250713125428_InitialCreate12.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713125428_InitialCreate12.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713125428_InitialCreate12.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T12:54:28.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "20250713122846_InitialCreate1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713122846_InitialCreate1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713122846_InitialCreate1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T12:28:46.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "20250713120730_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713120730_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713120730_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T12:07:31.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "20250713080819_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080819_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080819_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T08:08:19.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "20250713080434_FixWarehouseStockRelations.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080434_FixWarehouseStockRelations.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080434_FixWarehouseStockRelations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T08:04:35.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "20250713080117_ml23.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080117_ml23.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713080117_ml23.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T08:01:17.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "20250713075833_FixWarehouseStocksSchema.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713075833_FixWarehouseStocksSchema.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713075833_FixWarehouseStocksSchema.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T07:58:33.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "20250713075048_CleanupWarehouseStocksSchema.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713075048_CleanupWarehouseStocksSchema.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713075048_CleanupWarehouseStocksSchema.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T07:50:48.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "20250713074330_FixWarehouseStocksPK.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713074330_FixWarehouseStocksPK.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713074330_FixWarehouseStocksPK.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T07:43:30.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "20250713072553_ml2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713072553_ml2.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713072553_ml2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T07:25:53.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20250713071805_ml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713071805_ml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Migrations\\20250713071805_ml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T07:18:05.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "PurchaseInvoice.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\PurchaseInvoice.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\PurchaseInvoice.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\PurchaseInvoice.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\PurchaseInvoice.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:54:48.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "PurchaseInvoiceUploadDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\PurchaseInvoiceUploadDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\PurchaseInvoiceUploadDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\PurchaseInvoiceUploadDto.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\PurchaseInvoiceUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:55:10.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "SalesOrder.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\SalesOrder.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\SalesOrder.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\SalesOrder.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\SalesOrder.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwCQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T11:18:52.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "OperationCostAggregateItemDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationCostAggregateItemDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\OperationCostAggregateItemDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationCostAggregateItemDto.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\OperationCostAggregateItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T07:35:48.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "OperationCostReportDto.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationCostReportDto.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\OperationCostReportDto.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationCostReportDto.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\OperationCostReportDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T06:20:21.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "OperationCost.cs",
+              "DocumentMoniker": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationCost.cs",
+              "RelativeDocumentMoniker": "InventoryAPI\\Models\\OperationCost.cs",
+              "ToolTip": "D:\\MMusadFolder\\InventoryAPI\\InventoryAPI\\InventoryAPI\\Models\\OperationCost.cs",
+              "RelativeToolTip": "InventoryAPI\\Models\\OperationCost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T08:59:45.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
