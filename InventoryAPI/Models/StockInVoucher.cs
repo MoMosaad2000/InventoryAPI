@@ -1,4 +1,6 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace InventoryAPI.Models
@@ -9,15 +11,27 @@ namespace InventoryAPI.Models
         public int Id { get; set; }
 
         [Required]
+        public int SequenceNumber { get; set; }
+
+        [Required]
         public DateTime TransferDate { get; set; } = DateTime.UtcNow;
 
+        [MaxLength(30)]
+        public string SourceType { get; set; } = "Supplier";
+
+        public int? SupplierId { get; set; }
+        public Supplier? Supplier { get; set; }
+
+        public int? CustomerId { get; set; }
+        public Customer? Customer { get; set; }
+
         public string? WarehouseKeeperName { get; set; }
+        public string? WarehouseKeeperSignature { get; set; }
+
+        public string? OperatingOrder { get; set; }
         public string? Notes { get; set; }
 
-        // خاصية أمر التشغيل الجديدة
-        public string? OperatingOrder { get; set; } = "";
-
-        public List<StockInVoucherItem> Items { get; set; } = new List<StockInVoucherItem>();
+        public List<StockInVoucherItem> Items { get; set; } = new();
     }
 
     public class StockInVoucherItem
@@ -27,42 +41,52 @@ namespace InventoryAPI.Models
 
         [Required]
         public int StockInVoucherId { get; set; }
-
-        [ForeignKey("StockInVoucherId")]
         public StockInVoucher? StockInVoucher { get; set; }
 
-        [Required]
-        public int ProductId { get; set; }
+        [MaxLength(30)]
+        public string ItemType { get; set; } = "Product";
 
-        [ForeignKey("ProductId")]
+        public int? ProductId { get; set; }
         public Product? Product { get; set; }
 
-        [Required]
-        public int SupplierId { get; set; }
+        public int? FinalProductId { get; set; }
+        public FinalProduct? FinalProduct { get; set; }
 
-        [ForeignKey("SupplierId")]
+        public string? ItemName { get; set; }
+        public string? ItemCode { get; set; }
+
+        public int? SupplierId { get; set; }
         public Supplier? Supplier { get; set; }
+
+        public int? CustomerId { get; set; }
+        public Customer? Customer { get; set; }
 
         [Required]
         public int WarehouseId { get; set; }
-
-        [ForeignKey("WarehouseId")]
         public Warehouse? Warehouse { get; set; }
 
         [Required]
-        public int Quantity { get; set; }
+        public decimal Quantity { get; set; } // بدل int
 
         [Required]
+        [Column(TypeName = "decimal(18,2)")]
         public decimal Price { get; set; }
-        public string Unit { get; set; } = "حبة";
 
-        public decimal Tax { get; set; } = 0;
-        public decimal Discount { get; set; } = 0;
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal Tax { get; set; }
 
-        // يتم احتساب التكلفة الإجمالية وفقاً للصيغة التالية:
-        public decimal TotalCost => (Quantity * Price) + (Quantity * Price * Tax / 100) - Discount;
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal Discount { get; set; }
 
-        // خاصية كود اللون الجديدة
+        [Required]
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal TotalCost { get; set; }
+
+        [Required]
+        [Column(TypeName = "decimal(18,6)")]
+        public decimal RemainingQuantity { get; set; }
+
+        public string? Unit { get; set; } = "حبة";
         public string? ColorCode { get; set; } = "";
     }
 }

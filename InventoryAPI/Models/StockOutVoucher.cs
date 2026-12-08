@@ -1,5 +1,8 @@
-﻿using System.ComponentModel.DataAnnotations.Schema;
+// Models/StockOutVoucher.cs
+using System;
+using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace InventoryAPI.Models
 {
@@ -11,19 +14,28 @@ namespace InventoryAPI.Models
         [Required]
         public DateTime TransferDate { get; set; } = DateTime.UtcNow;
 
-        public int CustomerId { get; set; }
+        // Customer | Supplier
+        public string DestinationType { get; set; } = "Customer";
+
+        public int? CustomerId { get; set; }
         public Customer? Customer { get; set; }
+
+        public int? SupplierId { get; set; }
+        public Supplier? Supplier { get; set; }
+
+        // kept nullable for old records/backward compatibility only
+        public int? ToWarehouseId { get; set; }
+        public Warehouse? ToWarehouse { get; set; }
 
         public string? WarehouseKeeperName { get; set; }
 
-        // الحقل الجديد: أمر التشغيل
-        public string? OperatingOrder { get; set; }
+        // ✅ خاصية حفظ التوقيع الإلكتروني كـ Base64
+        public string? WarehouseKeeperSignature { get; set; }
 
-        // الحقل الجديد: الملاحظات (يمكن أن تكون فارغة)
+        public string? OperatingOrder { get; set; }
         public string? Notes { get; set; }
 
-        public List<StockOutVoucherItem> Items { get; set; } = new List<StockOutVoucherItem>();
-    
+        public List<StockOutVoucherItem> Items { get; set; } = new();
     }
 
     public class StockOutVoucherItem
@@ -33,37 +45,50 @@ namespace InventoryAPI.Models
 
         [Required]
         public int StockOutVoucherId { get; set; }
-
-        [ForeignKey("StockOutVoucherId")]
         public StockOutVoucher? StockOutVoucher { get; set; }
 
-        [Required]
-        public int ProductId { get; set; }
+        [MaxLength(30)]
+        public string ItemType { get; set; } = "Product";
 
-        [ForeignKey("ProductId")]
+        public int? ProductId { get; set; }
         public Product? Product { get; set; }
+
+        public int? FinalProductId { get; set; }
+        public FinalProduct? FinalProduct { get; set; }
+
+        public string ProductCode { get; set; } = "";
+        public string ProductName { get; set; } = "";
+        public string Unit { get; set; } = "";
 
         [Required]
         public int WarehouseId { get; set; }
-
-        [ForeignKey("WarehouseId")]
         public Warehouse? Warehouse { get; set; }
 
-        public int CustomerId { get; set; }
-
-        [ForeignKey("CustomerId")]
+        public int? CustomerId { get; set; }
         public Customer? Customer { get; set; }
 
-        [Required]
-        public int Quantity { get; set; }
+        public int? SupplierId { get; set; }
+        public Supplier? Supplier { get; set; }
 
+        [Column(TypeName = "decimal(65,30)")]
+        public decimal Quantity { get; set; }
+
+        [Column(TypeName = "decimal(18,2)")]
         public decimal Price { get; set; }
-        public string Unit { get; set; } 
 
+        [Column(TypeName = "decimal(18,2)")]
         public decimal Tax { get; set; } = 0;
+
+        [Column(TypeName = "decimal(18,2)")]
         public decimal Discount { get; set; } = 0;
 
-        // الحقل الجديد: كود اللون
-        public string? ColorCode { get; set; }
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal TotalCost { get; set; }
+
+        [System.Text.Json.Serialization.JsonIgnore]
+        [Column(TypeName = "longtext")]
+        public string? FifoAllocationsJson { get; set; }
+
+        public string? ColorCode { get; set; } = "";
     }
 }

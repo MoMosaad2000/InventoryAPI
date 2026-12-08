@@ -20,30 +20,45 @@ namespace InventoryAPI.Security
 
         protected override Task<AuthenticateResult> HandleAuthenticateAsync()
         {
-            if (!Request.Headers.ContainsKey("Authorization"))
-                return Task.FromResult(AuthenticateResult.Fail("Missing Authorization Header"));
+            try
+            {
+                if (!Request.Headers.ContainsKey("Authorization"))
+                    return Task.FromResult(AuthenticateResult.Fail("Missing Authorization Header"));
 
-            var authHeader = AuthenticationHeaderValue.Parse(Request.Headers["Authorization"]);
-            var credentialBytes = Convert.FromBase64String(authHeader.Parameter ?? "");
-            var credentials = Encoding.UTF8.GetString(credentialBytes).Split(':');
+                var authHeader = AuthenticationHeaderValue.Parse(Request.Headers["Authorization"]);
 
-            if (credentials.Length != 2)
+                if (!string.Equals(authHeader.Scheme, "Basic", StringComparison.OrdinalIgnoreCase))
+                    return Task.FromResult(AuthenticateResult.Fail("Invalid Authorization Scheme"));
+
+                if (string.IsNullOrWhiteSpace(authHeader.Parameter))
+                    return Task.FromResult(AuthenticateResult.Fail("Missing Authorization Parameter"));
+
+                var credentialBytes = Convert.FromBase64String(authHeader.Parameter);
+                var credentialsRaw = Encoding.UTF8.GetString(credentialBytes);
+
+                var parts = credentialsRaw.Split(':', 2);
+                if (parts.Length != 2)
+                    return Task.FromResult(AuthenticateResult.Fail("Invalid Authorization Header"));
+
+                var username = (parts[0] ?? "").Trim();
+                var password = (parts[1] ?? "").Trim();
+
+                // ✅ هنا التثبيت النهائي: Areka (مش Areeka)
+                if (username != "Areka@Mosaad25" || password != "35831629m")
+                    return Task.FromResult(AuthenticateResult.Fail("Invalid Username or Password"));
+
+                var claims = new[] { new Claim(ClaimTypes.Name, username) };
+                var identity = new ClaimsIdentity(claims, Scheme.Name);
+                var principal = new ClaimsPrincipal(identity);
+                var ticket = new AuthenticationTicket(principal, Scheme.Name);
+
+                return Task.FromResult(AuthenticateResult.Success(ticket));
+            }
+            catch (Exception ex)
+            {
+                Logger.LogError(ex, "BasicAuth parsing failed");
                 return Task.FromResult(AuthenticateResult.Fail("Invalid Authorization Header"));
-
-            var username = credentials[0];
-            var password = credentials[1];
-
-            // ✅ استخدم بيانات حقيقية أو تحقق من قاعدة بيانات
-            if (username != "Areka@Mosaad25" || password != "35831629m")
-                return Task.FromResult(AuthenticateResult.Fail("Invalid Username or Password"));
-
-
-            var claims = new[] { new Claim(ClaimTypes.Name, username) };
-            var identity = new ClaimsIdentity(claims, Scheme.Name);
-            var principal = new ClaimsPrincipal(identity);
-            var ticket = new AuthenticationTicket(principal, Scheme.Name);
-
-            return Task.FromResult(AuthenticateResult.Success(ticket));
+            }
         }
     }
 }

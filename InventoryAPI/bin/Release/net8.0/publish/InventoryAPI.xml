@@ -1,0 +1,1322 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>InventoryAPI</name>
+    </assembly>
+    <members>
+        <member name="M:InventoryAPI.Controllers.WebsiteProductsController.RepairProductLinksAndQrCodes(System.Threading.CancellationToken)">
+            <summary>
+            Repairs ProductPageUrl and QR images for products created before the
+            HashRouter product route was introduced.
+            Run this endpoint once after publishing the corrected controller.
+            </summary>
+        </member>
+        <member name="T:InventoryAPI.Controllers.WebsiteProductSingleFileUploadRequest">
+            <summary>
+            Multipart request used by the standalone image/PDF upload endpoints.
+            Kept in this controller file so replacing the controller is sufficient.
+            </summary>
+        </member>
+        <member name="T:InventoryAPI.Models.MaintenanceWorkOrder">
+            <summary>
+            Represents a maintenance work order for a maintenance machine.
+            </summary>
+        </member>
+        <member name="T:InventoryAPI.Models.PreventiveMaintenanceTask">
+            <summary>
+            Represents a preventive maintenance task for a maintenance machine.
+            </summary>
+        </member>
+        <member name="M:InventoryAPI.Migrations.InitialBaseline.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.InitialBaseline1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.InitialBaseline1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.InitialBaseline1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.InitialBaseline1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesClassificationToSalesOrders">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesClassificationToSalesOrders.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesClassificationToSalesOrders.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesClassificationToSalesOrders.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVouchers">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVouchers.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVouchers.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVouchers.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher6">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher6.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher6.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher6.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher7">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher7.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher7.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher7.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher8">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher8.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher8.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher8.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher9">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher9.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher9.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher9.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher10">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher10.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher10.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher10.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher11">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher11.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher11.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher11.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher12">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher12.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher12.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher12.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher13">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher13.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher13.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher13.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher14">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher14.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher14.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher14.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher15">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher15.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher15.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher15.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher18">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher18.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher18.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher18.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher19">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher19.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher19.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher19.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher20">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher20.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher20.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher20.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher21">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher21.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher21.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher21.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher22">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher22.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher22.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher22.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher23">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher23.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher23.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher23.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher24">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher24.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher24.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher24.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher25">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher25.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher25.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDeliveryVoucher25.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDelivery">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDelivery1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDelivery2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDelivery3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDelivery4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddFurnitureDelivery5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddFurnitureDelivery5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs6">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs6.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs6.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs6.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs7">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs7.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs7.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs7.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs8">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs8.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs8.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs8.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.Fixs9">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs9.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs9.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.Fixs9.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles6">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles6.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles6.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles6.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles7">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles7.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles7.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles7.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles8">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles8.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles8.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles8.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles9">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles9.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles9.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles9.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles10.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles11">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles11.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles11.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles11.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles12">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles12.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles12.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles12.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.NewRoles13">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles13.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles13.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.NewRoles13.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddWebsiteProductsOnly1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddWebsiteProductsOnly2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddWebsiteProductsOnly2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddQuotationOwnerAndZatcaCustomerData1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecoupleOperationOrderFromSalesOrder">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecoupleOperationOrderFromSalesOrder.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecoupleOperationOrderFromSalesOrder.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecoupleOperationOrderFromSalesOrder.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany6">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany6.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany6.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany6.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany7">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany7.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany7.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany7.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany8">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany8.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany8.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany8.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany9">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany9.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany9.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany9.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany10">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany10.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany10.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany10.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany11">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany11.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany11.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany11.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany12">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany12.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany12.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany12.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany13">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany13.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany13.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany13.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany14">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany14.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany14.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany14.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany15">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany15.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany15.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany15.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany16">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany16.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany16.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany16.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany17">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany17.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany17.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany17.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany18">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany18.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany18.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany18.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany19">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany19.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany19.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AddSalesmenDepartmentsManyToMany19.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecimalNum">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecimalNum1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecimalNum2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecimalNum3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecimalNum4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.DecimalNum5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.DecimalNum5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.reports">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.reports1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.reports2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.reports2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.AllowDecimalQuantityInOperationOrders1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications4">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications4.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications4.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications4.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications6">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications6.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications6.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications6.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.technicalspecifications7">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications7.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications7.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.technicalspecifications7.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport1">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport2">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport3">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport5">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport5.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport5.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport5.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport6">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport6.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport6.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport6.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport7">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport7.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport7.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport7.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Migrations.newReport8">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport8.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport8.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.Migrations.newReport8.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InventoryAPI.Security.PasswordHasher">
+             <summary>
+             PBKDF2 password hasher with per-password salt.
+             Format: PBKDF2$iterations$saltBase64$hashBase64
+            
+             IMPORTANT:
+             Verify also accepts legacy plain-text passwords only so old seeded users
+             can login once. AuthService will immediately upgrade them to PBKDF2.
+             </summary>
+        </member>
+    </members>
+</doc>

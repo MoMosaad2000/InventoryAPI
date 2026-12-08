@@ -21,10 +21,12 @@ namespace InventoryAPI.Controllers
             _env = env;
         }
 
+        // ================= GET BY ID =================
         [HttpGet("{id}")]
         public async Task<ActionResult<ProductResponseDto>> GetProduct(int id)
         {
             var product = await _context.Products
+                .AsNoTracking()
                 .Include(p => p.SubCategory)
                 .Include(p => p.Warehouse)
                 .FirstOrDefaultAsync(p => p.Id == id);
@@ -32,38 +34,32 @@ namespace InventoryAPI.Controllers
             if (product == null)
                 return NotFound();
 
-            var dto = new ProductResponseDto
-            {
-                Id = product.Id,
-                Name = product.Name,
-                Code = product.Code,
-                Description = product.Description,
-                Unit = product.Unit,
-                ColorCode = product.ColorCode,
-                SubCategoryId = product.SubCategoryId,
-                WarehouseId = product.WarehouseId,
-                Quantity = product.Quantity,
-                ImageUrl = string.IsNullOrEmpty(product.ImagePath)
-                    ? null
-                    : $"{Request.Scheme}://{Request.Host}/{product.ImagePath.Replace("\\", "/")}",
-                SubCategoryName = product.SubCategory?.Name,
-                WarehouseName = product.Warehouse?.Name
-            };
-
-            return Ok(dto);
+            return Ok(MapToDto(product));
         }
 
+        // ================= DEBUG DB =================
+        [HttpGet("check-db")]
+        public IActionResult CheckDb()
+        {
+            var conn = _context.Database.GetDbConnection().ConnectionString;
+            return Ok(conn);
+        }
+
+        // ================= GET ALL / FILTER =================
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<ProductResponseDto>>> GetProductsByCategoryAndSubCategory(int? categoryId = null, int? subCategoryId = null)
+        public async Task<ActionResult<IEnumerable<ProductResponseDto>>> GetProducts(
+            [FromQuery] int? categoryId,
+            [FromQuery] int? subCategoryId)
         {
             var query = _context.Products
+                .AsNoTracking()
                 .Include(p => p.SubCategory)
                 .Include(p => p.Warehouse)
                 .AsQueryable();
 
             if (categoryId.HasValue)
             {
-                query = query.Where(p => p.SubCategory!.CategoryId == categoryId.Value);
+                query = query.Where(p => p.SubCategory != null && p.SubCategory.CategoryId == categoryId.Value);
             }
 
             if (subCategoryId.HasValue)
@@ -73,25 +69,10 @@ namespace InventoryAPI.Controllers
 
             var products = await query.ToListAsync();
 
-            return Ok(products.Select(product => new ProductResponseDto
-            {
-                Id = product.Id,
-                Name = product.Name,
-                Code = product.Code,
-                Description = product.Description,
-                Unit = product.Unit,
-                ColorCode = product.ColorCode,
-                SubCategoryId = product.SubCategoryId,
-                WarehouseId = product.WarehouseId,
-                Quantity = product.Quantity,
-                ImageUrl = string.IsNullOrEmpty(product.ImagePath)
-                    ? null
-                    : $"{Request.Scheme}://{Request.Host}/{product.ImagePath.Replace("\\", "/")}",
-                SubCategoryName = product.SubCategory?.Name,
-                WarehouseName = product.Warehouse?.Name
-            }));
+            return Ok(products.Select(MapToDto));
         }
 
+        // ================= UPLOAD =================
         [HttpPost("upload")]
         [RequestSizeLimit(50_000_000)]
         public async Task<IActionResult> UploadProduct([FromForm] ProductUploadDto dto)
@@ -123,6 +104,10 @@ namespace InventoryAPI.Controllers
                 }
 
                 newProduct.Quantity = 0;
+
+                if (newProduct.ReorderPoint < 0)
+                    newProduct.ReorderPoint = 0;
+
                 _context.Products.Add(newProduct);
                 await _context.SaveChangesAsync();
 
@@ -134,18 +119,41 @@ namespace InventoryAPI.Controllers
             }
         }
 
+        // ================= DELETE =================
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteProduct(int id)
         {
             var product = await _context.Products.FindAsync(id);
-            if (product == null) return NotFound();
+            if (product == null)
+                return NotFound();
 
             _context.Products.Remove(product);
             await _context.SaveChangesAsync();
 
             return NoContent();
         }
-    }
 
-   
+        // ================= MAPPER =================
+        private ProductResponseDto MapToDto(Product product)
+        {
+            return new ProductResponseDto
+            {
+                Id = product.Id,
+                Name = product.Name,
+                Code = product.Code,
+                Description = product.Description,
+                Unit = product.Unit,
+                ColorCode = product.ColorCode,
+                SubCategoryId = product.SubCategoryId,
+                WarehouseId = product.WarehouseId,
+                Quantity = product.Quantity,
+                ReorderPoint = product.ReorderPoint,
+                ImageUrl = string.IsNullOrEmpty(product.ImagePath)
+                    ? null
+                    : $"{Request.Scheme}://{Request.Host}/{product.ImagePath.Replace("\\", "/")}",
+                SubCategoryName = product.SubCategory?.Name,
+                WarehouseName = product.Warehouse?.Name
+            };
+        }
+    }
 }

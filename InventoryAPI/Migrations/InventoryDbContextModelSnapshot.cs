@@ -19,6 +19,395 @@ namespace InventoryAPI.Migrations
                 .HasAnnotation("ProductVersion", "8.0.0")
                 .HasAnnotation("Relational:MaxIdentifierLength", 64);
 
+            modelBuilder.Entity("InventoryAPI.Models.Account", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("AccountCode")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("AccountName")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("AllocationBasis")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("MainClassification")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Accounts");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.AuditLog", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Action")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<int?>("EntityId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("EntityName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("IpAddress")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("NewValues")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("OldValues")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<DateTime>("Timestamp")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("UserAgent")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int?>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("AuditLogs");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.PasswordResetCode", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<int>("Attempts")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CodeHash")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("ExpiresAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("IpAddress")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<DateTime?>("UsedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("PasswordResetCodes");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.Permission", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Category")
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("Description")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Permissions");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.RefreshToken", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("ExpiresAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("IpAddress")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("ReplacedByTokenHash")
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.Property<DateTime?>("RevokedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("TokenHash")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.Property<string>("UserAgent")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("TokenHash")
+                        .IsUnique();
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("RefreshTokens");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.Role", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Description")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Roles");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.RolePermission", b =>
+                {
+                    b.Property<int>("RoleId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("PermissionId")
+                        .HasColumnType("int");
+
+                    b.HasKey("RoleId", "PermissionId");
+
+                    b.HasIndex("PermissionId");
+
+                    b.ToTable("RolePermissions");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.User", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("CreatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("DisplayName")
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<int>("FailedLoginAttempts")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("IsMaster")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<DateTime?>("LastLoginAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("LockoutEndAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("PasswordHash")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("PhoneNumber")
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
+
+                    b.Property<int>("RoleId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("UpdatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Username")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("RoleId");
+
+                    b.HasIndex("Username")
+                        .IsUnique();
+
+                    b.ToTable("Users");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.UserActivity", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Action")
+                        .HasMaxLength(120)
+                        .HasColumnType("varchar(120)");
+
+                    b.Property<string>("Controller")
+                        .HasMaxLength(120)
+                        .HasColumnType("varchar(120)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("IpAddress")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("Method")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("varchar(20)");
+
+                    b.Property<string>("Path")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int>("StatusCode")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserAgent")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int?>("UserId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("UserSessionId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("UserSessionId");
+
+                    b.ToTable("UserActivities");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.UserSession", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Browser")
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("Device")
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("IpAddress")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<DateTime>("LastSeenAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("LoginAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("LogoutAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("OperatingSystem")
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("SessionKey")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
+                    b.Property<string>("UserAgent")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("SessionKey")
+                        .IsUnique();
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("UserSessions");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.Category", b =>
                 {
                     b.Property<int>("Id")
@@ -31,7 +420,7 @@ namespace InventoryAPI.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Categories", (string)null);
+                    b.ToTable("Categories");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.Customer", b =>
@@ -62,7 +451,267 @@ namespace InventoryAPI.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Customers", (string)null);
+                    b.ToTable("Customers");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecification", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Answer01")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer02")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer03")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer04")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer05")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer06")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer07")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer08")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer09")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer10")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer11")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer12")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer13")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer14")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Answer15")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int>("AnswerRevision")
+                        .IsConcurrencyToken()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasDefaultValue(0);
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("CreatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("FinalizedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("FinalizedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("IsFinalized")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<int>("OrderNumber")
+                        .HasColumnType("int");
+
+                    b.Property<string>("RepresentativeName")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<int?>("RequestNumber")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SalesOrderId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SalesmanId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("SignatureDataUrl")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CreatedByUserId");
+
+                    b.HasIndex("OrderNumber")
+                        .IsUnique();
+
+                    b.HasIndex("RequestNumber")
+                        .IsUnique();
+
+                    b.HasIndex("SalesOrderId")
+                        .IsUnique();
+
+                    b.HasIndex("SalesmanId");
+
+                    b.ToTable("CustomerTechnicalSpecifications", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecificationAnswer", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Answer")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("CreatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CreatedByUsername")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<int>("CustomerTechnicalSpecificationId")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("IsInitial")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<int>("QuestionNumber")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CustomerTechnicalSpecificationId", "QuestionNumber");
+
+                    b.ToTable("CustomerTechnicalSpecificationAnswers", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecificationAttachment", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("ContentType")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<int>("CustomerTechnicalSpecificationId")
+                        .HasColumnType("int");
+
+                    b.Property<long>("FileSize")
+                        .HasColumnType("bigint");
+
+                    b.Property<string>("FileUrl")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("OriginalFileName")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("varchar(255)");
+
+                    b.Property<string>("StoredFileName")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("varchar(255)");
+
+                    b.Property<DateTime>("UploadedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CustomerTechnicalSpecificationId");
+
+                    b.ToTable("CustomerTechnicalSpecificationAttachments", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecificationNote", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("CreatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CreatedByUsername")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<int>("CustomerTechnicalSpecificationId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("LastAnswerIdAtCreation")
+                        .HasColumnType("int");
+
+                    b.Property<int>("QuestionNumber")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("RequiresClarification")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<DateTime?>("ResolvedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("ResolvedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ResolvedByUsername")
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasMaxLength(2000)
+                        .HasColumnType("varchar(2000)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CustomerTechnicalSpecificationId", "QuestionNumber");
+
+                    b.ToTable("CustomerTechnicalSpecificationNotes", (string)null);
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.FinalProduct", b =>
@@ -75,6 +724,9 @@ namespace InventoryAPI.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<string>("ColorCode")
+                        .HasColumnType("longtext");
+
                     b.Property<string>("Description")
                         .IsRequired()
                         .HasColumnType("longtext");
@@ -82,8 +734,15 @@ namespace InventoryAPI.Migrations
                     b.Property<string>("ImagePath")
                         .HasColumnType("longtext");
 
+                    b.Property<decimal>("InitialPrice")
+                        .HasColumnType("decimal(18,2)");
+
                     b.Property<int>("MainCategoryId")
                         .HasColumnType("int");
+
+                    b.Property<string>("MainCategoryName")
+                        .IsRequired()
+                        .HasColumnType("longtext");
 
                     b.Property<string>("Name")
                         .IsRequired()
@@ -94,6 +753,10 @@ namespace InventoryAPI.Migrations
 
                     b.Property<int>("SubCategoryId")
                         .HasColumnType("int");
+
+                    b.Property<string>("SubCategoryName")
+                        .IsRequired()
+                        .HasColumnType("longtext");
 
                     b.Property<string>("Unit")
                         .IsRequired()
@@ -117,7 +780,7 @@ namespace InventoryAPI.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
-                    b.Property<int>("FinalProductId")
+                    b.Property<int?>("FinalProductId")
                         .HasColumnType("int");
 
                     b.Property<string>("Name")
@@ -141,6 +804,139 @@ namespace InventoryAPI.Migrations
                     b.HasIndex("FinalProductId");
 
                     b.ToTable("FinalProductComponents");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.FurnitureDeliveryVoucher", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("CustomerAddress")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("CustomerCode")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("CustomerMobile")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("CustomerName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<DateTime?>("ReceiverDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ReceiverDeliveryDateTimeDrawing")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ReceiverFullNameDrawing")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ReceiverIdentityDrawing")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ReceiverMobileDrawing")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ReceiverName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<string>("ReceiverRole")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ReceiverSignature")
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("SalesOrderId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("SalesOrderNumber")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("VoucherDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("VoucherNumber")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("VoucherNumber")
+                        .IsUnique();
+
+                    b.ToTable("FurnitureDeliveryVouchers", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.FurnitureDeliveryVoucherItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<int?>("FinalProductId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("FurnitureDeliveryVoucherId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Notes")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("NotesDrawing")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ProductCode")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("ProductName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<decimal>("Quantity")
+                        .HasPrecision(18, 3)
+                        .HasColumnType("decimal(18,3)");
+
+                    b.Property<int>("Serial")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("TotalPrice")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("UnitPrice")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("FurnitureDeliveryVoucherId");
+
+                    b.ToTable("FurnitureDeliveryVoucherItems", (string)null);
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.IndirectCost", b =>
@@ -202,7 +998,238 @@ namespace InventoryAPI.Migrations
                     b.ToTable("InvoiceAttachments");
                 });
 
-            modelBuilder.Entity("InventoryAPI.Models.OperationOrderItem", b =>
+            modelBuilder.Entity("InventoryAPI.Models.MaintenanceMachine", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("AssetCode")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("AssetName")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ResponsibleTechnician")
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)")
+                        .HasDefaultValue("نشط");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("AssetCode")
+                        .IsUnique();
+
+                    b.ToTable("maintenancemachines", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaintenanceWorkOrder", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("FailureReason")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<int>("MaintenanceMachineId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("OrderDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ProblemDescription")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("ProblemType")
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<string>("ResponsibleTechnician")
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<string>("SpareParts")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)")
+                        .HasDefaultValue("مفتوح");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("WorkOrderNumber")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MaintenanceMachineId");
+
+                    b.ToTable("maintenanceworkorders", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaterialIssue", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("CustomerId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CustomerName")
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<int?>("DepartmentCategoryId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("DestinationType")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
+
+                    b.Property<int>("FromWarehouseId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Notes")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<int?>("OperatingOrderNumber")
+                        .HasColumnType("int");
+
+                    b.Property<string>("RequesterName")
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<byte[]>("RequesterSignature")
+                        .HasColumnType("longblob");
+
+                    b.Property<string>("RequesterSignatureMimeType")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<byte[]>("StoreKeeperSignature")
+                        .HasColumnType("longblob");
+
+                    b.Property<string>("StoreKeeperSignatureMimeType")
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("ToWarehouseId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("FromWarehouseId");
+
+                    b.HasIndex("ToWarehouseId");
+
+                    b.ToTable("MaterialIssues");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaterialIssueLine", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("AvailableQtyAtTime")
+                        .HasColumnType("decimal(18,3)");
+
+                    b.Property<string>("ColorCode")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<int?>("FinalProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ItemType")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
+
+                    b.Property<int>("LineNo")
+                        .HasColumnType("int");
+
+                    b.Property<int>("MaterialIssueId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Notes")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("ProductCode")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<int?>("ProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ProductName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<decimal>("RequestedQty")
+                        .HasColumnType("decimal(18,3)");
+
+                    b.Property<decimal>("TotalCost")
+                        .HasColumnType("decimal(18,3)");
+
+                    b.Property<string>("Unit")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<decimal>("UnitPrice")
+                        .HasColumnType("decimal(18,3)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MaterialIssueId");
+
+                    b.ToTable("MaterialIssueLines");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationCost", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -211,7 +1238,86 @@ namespace InventoryAPI.Migrations
                     b.Property<int>("OperationOrderId")
                         .HasColumnType("int");
 
-                    b.Property<int?>("OperationOrdersId")
+                    b.Property<DateTime>("OrderDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("OrderNumber")
+                        .HasColumnType("int");
+
+                    b.Property<string>("OrderStatus")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("OperationOrderId")
+                        .IsUnique();
+
+                    b.ToTable("OperationCosts");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationCostItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("AdditionalOperatingCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<decimal>("AdminCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<decimal>("MaterialsCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<int>("OperationCostId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ProductCode")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ProductName")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<decimal>("SalesMarketingCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<decimal>("TotalOperatingCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<decimal>("TotalProductCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<decimal>("WagesCost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("OperationCostId");
+
+                    b.ToTable("OperationCostItems");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationOrderItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("ColorCode")
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("OperationOrderId")
                         .HasColumnType("int");
 
                     b.Property<string>("ProductCode")
@@ -225,8 +1331,8 @@ namespace InventoryAPI.Migrations
                     b.Property<double>("ProductionDurationHours")
                         .HasColumnType("double");
 
-                    b.Property<int>("Quantity")
-                        .HasColumnType("int");
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(65,30)");
 
                     b.Property<string>("Unit")
                         .IsRequired()
@@ -234,9 +1340,9 @@ namespace InventoryAPI.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("OperationOrdersId");
+                    b.HasIndex("OperationOrderId");
 
-                    b.ToTable("OperationOrderItem");
+                    b.ToTable("OperationOrderItems");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.OperationOrders", b =>
@@ -245,22 +1351,217 @@ namespace InventoryAPI.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
-                    b.Property<DateTime>("CreationDate")
+                    b.Property<DateTime?>("ClosedAt")
                         .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("CustomerId")
+                        .HasColumnType("int");
 
                     b.Property<string>("CustomerName")
                         .IsRequired()
                         .HasColumnType("longtext");
 
-                    b.Property<DateTime>("ExpirationDate")
-                        .HasColumnType("datetime(6)");
+                    b.Property<bool>("IsClosed")
+                        .HasColumnType("tinyint(1)");
 
                     b.Property<int>("OrderNumber")
                         .HasColumnType("int");
 
+                    b.Property<DateTime>("ProductionDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("SalesOrderDate")
+                        .HasColumnType("datetime(6)");
+
                     b.HasKey("Id");
 
+                    b.HasIndex("CustomerId");
+
+                    b.HasIndex("OrderNumber")
+                        .IsUnique();
+
                     b.ToTable("OperationOrders");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.PaymentReceipt", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("Amount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("AmountInWords")
+                        .IsRequired()
+                        .HasMaxLength(400)
+                        .HasColumnType("varchar(400)");
+
+                    b.Property<string>("BankName")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("CheckNumber")
+                        .IsRequired()
+                        .HasMaxLength(120)
+                        .HasColumnType("varchar(120)");
+
+                    b.Property<string>("FactoryAddress")
+                        .IsRequired()
+                        .HasMaxLength(300)
+                        .HasColumnType("varchar(300)");
+
+                    b.Property<string>("FactoryCR")
+                        .IsRequired()
+                        .HasMaxLength(80)
+                        .HasColumnType("varchar(80)");
+
+                    b.Property<string>("FactoryName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<string>("FactoryPhone")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("FactoryVAT")
+                        .IsRequired()
+                        .HasMaxLength(80)
+                        .HasColumnType("varchar(80)");
+
+                    b.Property<bool>("PayCash")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayCheck")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayForDownPayment")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayForFinal")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayForOther")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayForQuotation")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayForReady")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<string>("PayForRef")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<bool>("PayForSalesOrder")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayForStage")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayMada")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("PayTransfer")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<int>("QuotationId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("ReceiptDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ReceiptNumber")
+                        .IsRequired()
+                        .HasMaxLength(60)
+                        .HasColumnType("varchar(60)");
+
+                    b.Property<string>("ReceivedFromId")
+                        .IsRequired()
+                        .HasMaxLength(120)
+                        .HasColumnType("varchar(120)");
+
+                    b.Property<string>("ReceivedFromName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<string>("ReceiverJob")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("ReceiverName")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("SignatureDataUrl")
+                        .HasColumnType("longtext");
+
+                    b.Property<DateTime>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("QuotationId")
+                        .IsUnique();
+
+                    b.ToTable("PaymentReceipts");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.PreventiveMaintenanceTask", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Frequency")
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<DateTime?>("LastMaintenanceDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("MaintenanceMachineId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("MaintenanceTaskType")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<DateTime?>("NextMaintenanceDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)")
+                        .HasDefaultValue("نشط");
+
+                    b.Property<string>("TaskNumber")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MaintenanceMachineId");
+
+                    b.ToTable("preventivemaintenancetasks", (string)null);
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.Product", b =>
@@ -286,7 +1587,13 @@ namespace InventoryAPI.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
-                    b.Property<int>("Quantity")
+                    b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<int>("ReorderPoint")
                         .HasColumnType("int");
 
                     b.Property<int>("SubCategoryId")
@@ -317,6 +1624,9 @@ namespace InventoryAPI.Migrations
                     b.Property<DateTime>("InvoiceDate")
                         .HasColumnType("datetime(6)");
 
+                    b.Property<int>("InvoiceNumber")
+                        .HasColumnType("int");
+
                     b.Property<int>("SupplierId")
                         .HasColumnType("int");
 
@@ -326,6 +1636,9 @@ namespace InventoryAPI.Migrations
                     b.HasKey("Id");
 
                     b.HasIndex("SupplierId");
+
+                    b.HasIndex(new[] { "InvoiceNumber" }, "IX_PurchaseInvoices_InvoiceNumber")
+                        .IsUnique();
 
                     b.ToTable("PurchaseInvoices");
                 });
@@ -348,10 +1661,13 @@ namespace InventoryAPI.Migrations
                     b.Property<int>("PurchaseInvoiceId")
                         .HasColumnType("int");
 
-                    b.Property<int>("Quantity")
-                        .HasColumnType("int");
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(65,30)");
 
                     b.Property<decimal>("Tax")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<decimal>("TotalCost")
                         .HasColumnType("decimal(65,30)");
 
                     b.Property<string>("Unit")
@@ -367,6 +1683,301 @@ namespace InventoryAPI.Migrations
                     b.ToTable("PurchaseInvoiceItems");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.Quotation", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("AdditionalNumber")
+                        .IsRequired()
+                        .HasMaxLength(4)
+                        .HasColumnType("varchar(4)");
+
+                    b.Property<string>("BuildingNumber")
+                        .IsRequired()
+                        .HasMaxLength(4)
+                        .HasColumnType("varchar(4)");
+
+                    b.Property<string>("City")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<DateTime?>("ConvertedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Country")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("CreatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CustomerAddress")
+                        .IsRequired()
+                        .HasMaxLength(300)
+                        .HasColumnType("varchar(300)");
+
+                    b.Property<string>("CustomerMobile")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
+
+                    b.Property<string>("CustomerName")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("CustomerType")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(20)
+                        .HasColumnType("varchar(20)")
+                        .HasDefaultValue("Individual");
+
+                    b.Property<string>("District")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<decimal>("DownPayment")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<DateTime?>("InstallationDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<bool>("IsConvertedToSalesOrder")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<string>("Notes")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("PaymentMethod")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<string>("PaymentTerms")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("PostalCode")
+                        .IsRequired()
+                        .HasMaxLength(5)
+                        .HasColumnType("varchar(5)");
+
+                    b.Property<string>("QuotationNumber")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<decimal>("RemainingAmount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("RepresentativeName")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<int?>("SalesOrderId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("SalesmanId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("SignatureDataUrl")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Street")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<decimal>("Subtotal")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("TaxRate")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("decimal(18,2)")
+                        .HasDefaultValue(0.15m);
+
+                    b.Property<decimal>("TaxTotal")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("TotalAfterDiscount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("TotalDiscount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("TotalWithTax")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CreatedByUserId");
+
+                    b.HasIndex("SalesmanId");
+
+                    b.ToTable("Quotations");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.QuotationLine", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("Discount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("ImageUrl")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<decimal>("LineSubtotal")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("LineTax")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("LineTotalWithTax")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("ProductCode")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("ProductName")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<int>("QuotationId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Unit")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<decimal>("UnitPrice")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("QuotationId");
+
+                    b.ToTable("QuotationLines");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.SalesDailyReport", b =>
+                {
+                    b.Property<long>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bigint");
+
+                    b.Property<int>("Calls")
+                        .HasColumnType("int");
+
+                    b.Property<int>("ConfirmedOrders")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ContactsJson")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("CreatedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("NewCustomers")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Notes")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("Quotations")
+                        .HasColumnType("int");
+
+                    b.Property<DateOnly>("ReportDate")
+                        .HasColumnType("date");
+
+                    b.Property<string>("RepresentativeName")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<decimal>("Sales")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<int>("SalesmanId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("SavedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("TasksJson")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("Visits")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CreatedByUserId", "ReportDate")
+                        .IsUnique();
+
+                    b.HasIndex("SalesmanId", "ReportDate")
+                        .IsUnique();
+
+                    b.ToTable("SalesDailyReports", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.SalesDepartment", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Code")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<int?>("ParentId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Code")
+                        .IsUnique();
+
+                    b.HasIndex("ParentId");
+
+                    b.ToTable("SalesDepartments", (string)null);
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.SalesOrder", b =>
                 {
                     b.Property<int>("Id")
@@ -376,11 +1987,44 @@ namespace InventoryAPI.Migrations
                     b.Property<DateTime>("CreationDate")
                         .HasColumnType("datetime(6)");
 
-                    b.Property<int>("CustomerId")
+                    b.Property<string>("CustomerAddress")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("CustomerExternalCode")
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("CustomerId")
                         .HasColumnType("int");
+
+                    b.Property<string>("CustomerMobile")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("CustomerName")
+                        .HasColumnType("longtext");
 
                     b.Property<DateTime>("ExpirationDate")
                         .HasColumnType("datetime(6)");
+
+                    b.Property<string>("LegalApprovalDateImage")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("LegalCustomerNameImage")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("LegalIdentityImage")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("LegalMobileImage")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("LegalSignatureImage")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("LegalSignerRole")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("LegalStampImage")
+                        .HasColumnType("longtext");
 
                     b.Property<string>("Notes")
                         .IsRequired()
@@ -397,9 +2041,28 @@ namespace InventoryAPI.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<string>("QuotationNumber")
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
+
                     b.Property<string>("RepresentativeName")
                         .IsRequired()
                         .HasColumnType("longtext");
+
+                    b.Property<string>("SalesChannel")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("SalesDepartment")
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<int?>("SalesDepartmentId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("SalesmanId")
+                        .HasColumnType("int");
 
                     b.Property<decimal>("Subtotal")
                         .HasColumnType("decimal(65,30)");
@@ -411,6 +2074,10 @@ namespace InventoryAPI.Migrations
 
                     b.HasIndex("CustomerId");
 
+                    b.HasIndex("SalesDepartmentId");
+
+                    b.HasIndex("SalesmanId");
+
                     b.ToTable("SalesOrder");
                 });
 
@@ -419,6 +2086,9 @@ namespace InventoryAPI.Migrations
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
+
+                    b.Property<decimal>("Discount")
+                        .HasColumnType("decimal(65,30)");
 
                     b.Property<string>("Drawing")
                         .HasColumnType("longtext");
@@ -435,8 +2105,8 @@ namespace InventoryAPI.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
-                    b.Property<int>("Quantity")
-                        .HasColumnType("int");
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(18,2)");
 
                     b.Property<int>("SalesOrderId")
                         .HasColumnType("int");
@@ -461,10 +2131,82 @@ namespace InventoryAPI.Migrations
                     b.ToTable("SalesOrderItem");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.Salesman", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("MobileNumber")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("varchar(20)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<string>("Photo")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("ProfileUrl")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("QrCodeImage")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("Role")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Salesmen", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.SalesmanReview", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Comment")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("CustomerName")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
+
+                    b.Property<decimal>("Rating")
+                        .HasColumnType("decimal(2,1)");
+
+                    b.Property<DateTime>("ReviewDate")
+                        .HasColumnType("date");
+
+                    b.Property<int>("SalesmanId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("SalesmanId");
+
+                    b.ToTable("Reviews", (string)null);
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.StockInVoucher", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<int?>("CustomerId")
                         .HasColumnType("int");
 
                     b.Property<string>("Notes")
@@ -472,6 +2214,14 @@ namespace InventoryAPI.Migrations
 
                     b.Property<string>("OperatingOrder")
                         .HasColumnType("longtext");
+
+                    b.Property<int>("SequenceNumber")
+                        .HasColumnType("int");
+
+                    b.Property<string>("SourceType")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
 
                     b.Property<int?>("SupplierId")
                         .HasColumnType("int");
@@ -482,7 +2232,12 @@ namespace InventoryAPI.Migrations
                     b.Property<string>("WarehouseKeeperName")
                         .HasColumnType("longtext");
 
+                    b.Property<string>("WarehouseKeeperSignature")
+                        .HasColumnType("longtext");
+
                     b.HasKey("Id");
+
+                    b.HasIndex("CustomerId");
 
                     b.HasIndex("SupplierId");
 
@@ -498,35 +2253,61 @@ namespace InventoryAPI.Migrations
                     b.Property<string>("ColorCode")
                         .HasColumnType("longtext");
 
+                    b.Property<int?>("CustomerId")
+                        .HasColumnType("int");
+
                     b.Property<decimal>("Discount")
-                        .HasColumnType("decimal(65,30)");
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<int?>("FinalProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ItemCode")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ItemName")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ItemType")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
 
                     b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<int?>("ProductId")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("Quantity")
                         .HasColumnType("decimal(65,30)");
 
-                    b.Property<int>("ProductId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("Quantity")
-                        .HasColumnType("int");
+                    b.Property<decimal>("RemainingQuantity")
+                        .HasColumnType("decimal(18,6)");
 
                     b.Property<int>("StockInVoucherId")
                         .HasColumnType("int");
 
-                    b.Property<int>("SupplierId")
+                    b.Property<int?>("SupplierId")
                         .HasColumnType("int");
 
                     b.Property<decimal>("Tax")
-                        .HasColumnType("decimal(65,30)");
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("TotalCost")
+                        .HasColumnType("decimal(18,2)");
 
                     b.Property<string>("Unit")
-                        .IsRequired()
                         .HasColumnType("longtext");
 
                     b.Property<int>("WarehouseId")
                         .HasColumnType("int");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("CustomerId");
+
+                    b.HasIndex("FinalProductId");
 
                     b.HasIndex("ProductId");
 
@@ -545,8 +2326,12 @@ namespace InventoryAPI.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
-                    b.Property<int>("CustomerId")
+                    b.Property<int?>("CustomerId")
                         .HasColumnType("int");
+
+                    b.Property<string>("DestinationType")
+                        .IsRequired()
+                        .HasColumnType("longtext");
 
                     b.Property<string>("Notes")
                         .HasColumnType("longtext");
@@ -554,15 +2339,28 @@ namespace InventoryAPI.Migrations
                     b.Property<string>("OperatingOrder")
                         .HasColumnType("longtext");
 
+                    b.Property<int?>("SupplierId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("ToWarehouseId")
+                        .HasColumnType("int");
+
                     b.Property<DateTime>("TransferDate")
                         .HasColumnType("datetime(6)");
 
                     b.Property<string>("WarehouseKeeperName")
                         .HasColumnType("longtext");
 
+                    b.Property<string>("WarehouseKeeperSignature")
+                        .HasColumnType("longtext");
+
                     b.HasKey("Id");
 
                     b.HasIndex("CustomerId");
+
+                    b.HasIndex("SupplierId");
+
+                    b.HasIndex("ToWarehouseId");
 
                     b.ToTable("StockOutVouchers");
                 });
@@ -576,26 +2374,51 @@ namespace InventoryAPI.Migrations
                     b.Property<string>("ColorCode")
                         .HasColumnType("longtext");
 
-                    b.Property<int>("CustomerId")
+                    b.Property<int?>("CustomerId")
                         .HasColumnType("int");
 
                     b.Property<decimal>("Discount")
-                        .HasColumnType("decimal(65,30)");
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("FifoAllocationsJson")
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("FinalProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ItemType")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
 
                     b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("ProductCode")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("ProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ProductName")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<decimal>("Quantity")
                         .HasColumnType("decimal(65,30)");
-
-                    b.Property<int>("ProductId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("Quantity")
-                        .HasColumnType("int");
 
                     b.Property<int>("StockOutVoucherId")
                         .HasColumnType("int");
 
+                    b.Property<int?>("SupplierId")
+                        .HasColumnType("int");
+
                     b.Property<decimal>("Tax")
-                        .HasColumnType("decimal(65,30)");
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<decimal>("TotalCost")
+                        .HasColumnType("decimal(18,2)");
 
                     b.Property<string>("Unit")
                         .IsRequired()
@@ -608,81 +2431,17 @@ namespace InventoryAPI.Migrations
 
                     b.HasIndex("CustomerId");
 
+                    b.HasIndex("FinalProductId");
+
                     b.HasIndex("ProductId");
 
                     b.HasIndex("StockOutVoucherId");
 
+                    b.HasIndex("SupplierId");
+
                     b.HasIndex("WarehouseId");
 
                     b.ToTable("StockOutVoucherItems");
-                });
-
-            modelBuilder.Entity("InventoryAPI.Models.StockTransfer", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    b.Property<int>("FromWarehouseId")
-                        .HasColumnType("int");
-
-                    b.Property<string>("Notes")
-                        .HasColumnType("longtext");
-
-                    b.Property<string>("OperatingOrder")
-                        .HasColumnType("longtext");
-
-                    b.Property<int>("ToWarehouseId")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("TransferDate")
-                        .HasColumnType("datetime(6)");
-
-                    b.Property<string>("WarehouseKeeperName")
-                        .HasColumnType("longtext");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("StockTransfers");
-                });
-
-            modelBuilder.Entity("InventoryAPI.Models.StockTransferItem", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    b.Property<string>("ColorCode")
-                        .HasColumnType("longtext");
-
-                    b.Property<decimal>("Price")
-                        .HasColumnType("decimal(65,30)");
-
-                    b.Property<int>("ProductId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("Quantity")
-                        .HasColumnType("int");
-
-                    b.Property<int>("StockTransferId")
-                        .HasColumnType("int");
-
-                    b.Property<string>("Unit")
-                        .IsRequired()
-                        .HasColumnType("longtext");
-
-                    b.Property<int>("WarehouseId")
-                        .HasColumnType("int");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("ProductId");
-
-                    b.HasIndex("StockTransferId");
-
-                    b.HasIndex("WarehouseId");
-
-                    b.ToTable("StockTransferItems");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.SubCategory", b =>
@@ -711,8 +2470,17 @@ namespace InventoryAPI.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
+                    b.Property<string>("Address")
+                        .HasColumnType("longtext");
+
                     b.Property<string>("ContactInfo")
                         .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("DeliveryLocation")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Email")
                         .HasColumnType("longtext");
 
                     b.Property<string>("Name")
@@ -749,16 +2517,25 @@ namespace InventoryAPI.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
-                    b.Property<int>("ProductId")
+                    b.Property<int?>("FinalProductId")
                         .HasColumnType("int");
 
-                    b.Property<int>("Quantity")
+                    b.Property<string>("ItemType")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("ProductId")
                         .HasColumnType("int");
+
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(65,30)");
 
                     b.Property<int>("WarehouseId")
                         .HasColumnType("int");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("FinalProductId");
 
                     b.HasIndex("ProductId");
 
@@ -767,15 +2544,415 @@ namespace InventoryAPI.Migrations
                     b.ToTable("WarehouseStocks");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.WebsiteProduct", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Accessories")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ColorCode")
+                        .HasColumnType("longtext");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Description")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("InstallationCatalogFileUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("InstallationVideoUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<string>("MainImageUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(250)
+                        .HasColumnType("varchar(250)");
+
+                    b.Property<int>("PieceCount")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("Price")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("ProductCode")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.Property<string>("ProductPageUrl")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<Guid>("PublicId")
+                        .HasColumnType("char(36)");
+
+                    b.Property<string>("QrCodeImageUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("ReviewsContactUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("SallaStoreUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<int>("StockQuantity")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SubCategoryId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("UpdatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<decimal>("Weights")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProductCode")
+                        .IsUnique();
+
+                    b.HasIndex("PublicId")
+                        .IsUnique();
+
+                    b.HasIndex("SubCategoryId");
+
+                    b.ToTable("WebsiteProducts", (string)null);
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.WebsiteProductImage", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ImageUrl")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<Guid>("PublicId")
+                        .HasColumnType("char(36)");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
+
+                    b.Property<int>("WebsiteProductId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("PublicId")
+                        .IsUnique();
+
+                    b.HasIndex("WebsiteProductId");
+
+                    b.ToTable("WebsiteProductImages", (string)null);
+                });
+
+            modelBuilder.Entity("SalesmanDepartments", b =>
+                {
+                    b.Property<int>("SalesmanId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SalesDepartmentId")
+                        .HasColumnType("int");
+
+                    b.HasKey("SalesmanId", "SalesDepartmentId");
+
+                    b.HasIndex("SalesDepartmentId");
+
+                    b.ToTable("SalesmanDepartments", (string)null);
+                });
+
+            modelBuilder.Entity("StockTransfer", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<int>("FromWarehouseId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("MaterialIssueId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Notes")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("OperatingOrder")
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("ToWarehouseId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("TransferDate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("WarehouseKeeperName")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("WarehouseKeeperSignature")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("StockTransfers");
+                });
+
+            modelBuilder.Entity("StockTransferItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("ColorCode")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("FifoAllocationsJson")
+                        .HasColumnType("longtext");
+
+                    b.Property<decimal?>("FifoTotalCost")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<int?>("FinalProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ItemCode")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ItemName")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("ItemType")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<int?>("ProductId")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("Quantity")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<int?>("StockInVoucherId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("StockTransferId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Unit")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("WarehouseId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("FinalProductId");
+
+                    b.HasIndex("ProductId");
+
+                    b.HasIndex("StockTransferId");
+
+                    b.HasIndex("WarehouseId");
+
+                    b.ToTable("StockTransferItems");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.AuditLog", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.PasswordResetCode", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.RefreshToken", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "User")
+                        .WithMany("RefreshTokens")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.RolePermission", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.Permission", "Permission")
+                        .WithMany("RolePermissions")
+                        .HasForeignKey("PermissionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.Auth.Role", "Role")
+                        .WithMany("RolePermissions")
+                        .HasForeignKey("RoleId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Permission");
+
+                    b.Navigation("Role");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.User", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.Role", "Role")
+                        .WithMany("Users")
+                        .HasForeignKey("RoleId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Role");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.UserActivity", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("InventoryAPI.Models.Auth.UserSession", "UserSession")
+                        .WithMany()
+                        .HasForeignKey("UserSessionId");
+
+                    b.Navigation("User");
+
+                    b.Navigation("UserSession");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.UserSession", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "User")
+                        .WithMany("Sessions")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecification", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "CreatedByUser")
+                        .WithMany()
+                        .HasForeignKey("CreatedByUserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.SalesOrder", "SalesOrder")
+                        .WithMany()
+                        .HasForeignKey("SalesOrderId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.Salesman", "Salesman")
+                        .WithMany()
+                        .HasForeignKey("SalesmanId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("CreatedByUser");
+
+                    b.Navigation("SalesOrder");
+
+                    b.Navigation("Salesman");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecificationAnswer", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.CustomerTechnicalSpecification", "CustomerTechnicalSpecification")
+                        .WithMany("AnswerHistory")
+                        .HasForeignKey("CustomerTechnicalSpecificationId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("CustomerTechnicalSpecification");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecificationAttachment", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.CustomerTechnicalSpecification", "CustomerTechnicalSpecification")
+                        .WithMany("Attachments")
+                        .HasForeignKey("CustomerTechnicalSpecificationId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("CustomerTechnicalSpecification");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecificationNote", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.CustomerTechnicalSpecification", "CustomerTechnicalSpecification")
+                        .WithMany("Notes")
+                        .HasForeignKey("CustomerTechnicalSpecificationId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("CustomerTechnicalSpecification");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.FinalProductComponent", b =>
                 {
                     b.HasOne("InventoryAPI.Models.FinalProduct", "FinalProduct")
                         .WithMany("Components")
                         .HasForeignKey("FinalProductId")
+                        .OnDelete(DeleteBehavior.Cascade);
+
+                    b.Navigation("FinalProduct");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.FurnitureDeliveryVoucherItem", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.FurnitureDeliveryVoucher", "FurnitureDeliveryVoucher")
+                        .WithMany("Items")
+                        .HasForeignKey("FurnitureDeliveryVoucherId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("FinalProduct");
+                    b.Navigation("FurnitureDeliveryVoucher");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.IndirectCost", b =>
@@ -800,11 +2977,108 @@ namespace InventoryAPI.Migrations
                     b.Navigation("PurchaseInvoice");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.MaintenanceWorkOrder", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.MaintenanceMachine", "MaintenanceMachine")
+                        .WithMany("WorkOrders")
+                        .HasForeignKey("MaintenanceMachineId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("MaintenanceMachine");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaterialIssue", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Warehouse", "FromWarehouse")
+                        .WithMany()
+                        .HasForeignKey("FromWarehouseId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.Warehouse", "ToWarehouse")
+                        .WithMany()
+                        .HasForeignKey("ToWarehouseId");
+
+                    b.Navigation("FromWarehouse");
+
+                    b.Navigation("ToWarehouse");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaterialIssueLine", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.MaterialIssue", "MaterialIssue")
+                        .WithMany("Lines")
+                        .HasForeignKey("MaterialIssueId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("MaterialIssue");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationCost", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.OperationOrders", "OperationOrder")
+                        .WithMany()
+                        .HasForeignKey("OperationOrderId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("OperationOrder");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationCostItem", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.OperationCost", "OperationCost")
+                        .WithMany("Items")
+                        .HasForeignKey("OperationCostId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("OperationCost");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.OperationOrderItem", b =>
                 {
-                    b.HasOne("InventoryAPI.Models.OperationOrders", null)
+                    b.HasOne("InventoryAPI.Models.OperationOrders", "OperationOrder")
                         .WithMany("Items")
-                        .HasForeignKey("OperationOrdersId");
+                        .HasForeignKey("OperationOrderId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("OperationOrder");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationOrders", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Customer", "Customer")
+                        .WithMany()
+                        .HasForeignKey("CustomerId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Customer");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.PaymentReceipt", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Quotation", "Quotation")
+                        .WithOne("PaymentReceipt")
+                        .HasForeignKey("InventoryAPI.Models.PaymentReceipt", "QuotationId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Quotation");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.PreventiveMaintenanceTask", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.MaintenanceMachine", "MaintenanceMachine")
+                        .WithMany("PreventiveTasks")
+                        .HasForeignKey("MaintenanceMachineId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("MaintenanceMachine");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.Product", b =>
@@ -856,13 +3130,76 @@ namespace InventoryAPI.Migrations
                     b.Navigation("PurchaseInvoice");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.Quotation", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "CreatedByUser")
+                        .WithMany()
+                        .HasForeignKey("CreatedByUserId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.HasOne("InventoryAPI.Models.Salesman", null)
+                        .WithMany()
+                        .HasForeignKey("SalesmanId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.Navigation("CreatedByUser");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.QuotationLine", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Quotation", "Quotation")
+                        .WithMany("Lines")
+                        .HasForeignKey("QuotationId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Quotation");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.SalesDailyReport", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Auth.User", "CreatedByUser")
+                        .WithMany()
+                        .HasForeignKey("CreatedByUserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.Salesman", "Salesman")
+                        .WithMany()
+                        .HasForeignKey("SalesmanId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("CreatedByUser");
+
+                    b.Navigation("Salesman");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.SalesDepartment", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.SalesDepartment", "Parent")
+                        .WithMany("Children")
+                        .HasForeignKey("ParentId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.Navigation("Parent");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.SalesOrder", b =>
                 {
                     b.HasOne("InventoryAPI.Models.Customer", "Customer")
                         .WithMany("SalesOrders")
-                        .HasForeignKey("CustomerId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("CustomerId");
+
+                    b.HasOne("InventoryAPI.Models.SalesDepartment", null)
+                        .WithMany()
+                        .HasForeignKey("SalesDepartmentId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.HasOne("InventoryAPI.Models.Salesman", null)
+                        .WithMany()
+                        .HasForeignKey("SalesmanId")
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.Navigation("Customer");
                 });
@@ -878,20 +3215,47 @@ namespace InventoryAPI.Migrations
                     b.Navigation("SalesOrder");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.SalesmanReview", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.Salesman", "Salesman")
+                        .WithMany("Reviews")
+                        .HasForeignKey("SalesmanId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Salesman");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.StockInVoucher", b =>
                 {
-                    b.HasOne("InventoryAPI.Models.Supplier", null)
+                    b.HasOne("InventoryAPI.Models.Customer", "Customer")
+                        .WithMany()
+                        .HasForeignKey("CustomerId");
+
+                    b.HasOne("InventoryAPI.Models.Supplier", "Supplier")
                         .WithMany("StockInVouchers")
                         .HasForeignKey("SupplierId");
+
+                    b.Navigation("Customer");
+
+                    b.Navigation("Supplier");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.StockInVoucherItem", b =>
                 {
+                    b.HasOne("InventoryAPI.Models.Customer", "Customer")
+                        .WithMany()
+                        .HasForeignKey("CustomerId");
+
+                    b.HasOne("InventoryAPI.Models.FinalProduct", "FinalProduct")
+                        .WithMany()
+                        .HasForeignKey("FinalProductId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
                     b.HasOne("InventoryAPI.Models.Product", "Product")
                         .WithMany()
                         .HasForeignKey("ProductId")
-                        .OnDelete(DeleteBehavior.Restrict)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.HasOne("InventoryAPI.Models.StockInVoucher", "StockInVoucher")
                         .WithMany("Items")
@@ -901,15 +3265,17 @@ namespace InventoryAPI.Migrations
 
                     b.HasOne("InventoryAPI.Models.Supplier", "Supplier")
                         .WithMany()
-                        .HasForeignKey("SupplierId")
-                        .OnDelete(DeleteBehavior.Restrict)
-                        .IsRequired();
+                        .HasForeignKey("SupplierId");
 
                     b.HasOne("InventoryAPI.Models.Warehouse", "Warehouse")
                         .WithMany()
                         .HasForeignKey("WarehouseId")
-                        .OnDelete(DeleteBehavior.Restrict)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Customer");
+
+                    b.Navigation("FinalProduct");
 
                     b.Navigation("Product");
 
@@ -924,26 +3290,36 @@ namespace InventoryAPI.Migrations
                 {
                     b.HasOne("InventoryAPI.Models.Customer", "Customer")
                         .WithMany("StockOutVouchers")
-                        .HasForeignKey("CustomerId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("CustomerId");
+
+                    b.HasOne("InventoryAPI.Models.Supplier", "Supplier")
+                        .WithMany()
+                        .HasForeignKey("SupplierId");
+
+                    b.HasOne("InventoryAPI.Models.Warehouse", "ToWarehouse")
+                        .WithMany()
+                        .HasForeignKey("ToWarehouseId");
 
                     b.Navigation("Customer");
+
+                    b.Navigation("Supplier");
+
+                    b.Navigation("ToWarehouse");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.StockOutVoucherItem", b =>
                 {
                     b.HasOne("InventoryAPI.Models.Customer", "Customer")
                         .WithMany()
-                        .HasForeignKey("CustomerId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("CustomerId");
+
+                    b.HasOne("InventoryAPI.Models.FinalProduct", "FinalProduct")
+                        .WithMany()
+                        .HasForeignKey("FinalProductId");
 
                     b.HasOne("InventoryAPI.Models.Product", "Product")
                         .WithMany()
-                        .HasForeignKey("ProductId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("ProductId");
 
                     b.HasOne("InventoryAPI.Models.StockOutVoucher", "StockOutVoucher")
                         .WithMany("Items")
@@ -951,6 +3327,10 @@ namespace InventoryAPI.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
+                    b.HasOne("InventoryAPI.Models.Supplier", "Supplier")
+                        .WithMany()
+                        .HasForeignKey("SupplierId");
+
                     b.HasOne("InventoryAPI.Models.Warehouse", "Warehouse")
                         .WithMany()
                         .HasForeignKey("WarehouseId")
@@ -959,36 +3339,13 @@ namespace InventoryAPI.Migrations
 
                     b.Navigation("Customer");
 
+                    b.Navigation("FinalProduct");
+
                     b.Navigation("Product");
 
                     b.Navigation("StockOutVoucher");
 
-                    b.Navigation("Warehouse");
-                });
-
-            modelBuilder.Entity("InventoryAPI.Models.StockTransferItem", b =>
-                {
-                    b.HasOne("InventoryAPI.Models.Product", "Product")
-                        .WithMany()
-                        .HasForeignKey("ProductId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("InventoryAPI.Models.StockTransfer", "StockTransfer")
-                        .WithMany("Items")
-                        .HasForeignKey("StockTransferId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("InventoryAPI.Models.Warehouse", "Warehouse")
-                        .WithMany()
-                        .HasForeignKey("WarehouseId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Product");
-
-                    b.Navigation("StockTransfer");
+                    b.Navigation("Supplier");
 
                     b.Navigation("Warehouse");
                 });
@@ -1006,11 +3363,15 @@ namespace InventoryAPI.Migrations
 
             modelBuilder.Entity("InventoryAPI.Models.WarehouseStock", b =>
                 {
+                    b.HasOne("InventoryAPI.Models.FinalProduct", "FinalProduct")
+                        .WithMany()
+                        .HasForeignKey("FinalProductId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
                     b.HasOne("InventoryAPI.Models.Product", "Product")
                         .WithMany()
                         .HasForeignKey("ProductId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.HasOne("InventoryAPI.Models.Warehouse", "Warehouse")
                         .WithMany("Stocks")
@@ -1018,9 +3379,98 @@ namespace InventoryAPI.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
+                    b.Navigation("FinalProduct");
+
                     b.Navigation("Product");
 
                     b.Navigation("Warehouse");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.WebsiteProduct", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.SubCategory", "SubCategory")
+                        .WithMany()
+                        .HasForeignKey("SubCategoryId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("SubCategory");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.WebsiteProductImage", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.WebsiteProduct", "WebsiteProduct")
+                        .WithMany("GalleryImages")
+                        .HasForeignKey("WebsiteProductId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("WebsiteProduct");
+                });
+
+            modelBuilder.Entity("SalesmanDepartments", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.SalesDepartment", null)
+                        .WithMany()
+                        .HasForeignKey("SalesDepartmentId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.Salesman", null)
+                        .WithMany()
+                        .HasForeignKey("SalesmanId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("StockTransferItem", b =>
+                {
+                    b.HasOne("InventoryAPI.Models.FinalProduct", "FinalProduct")
+                        .WithMany()
+                        .HasForeignKey("FinalProductId");
+
+                    b.HasOne("InventoryAPI.Models.Product", "Product")
+                        .WithMany()
+                        .HasForeignKey("ProductId");
+
+                    b.HasOne("StockTransfer", "StockTransfer")
+                        .WithMany("Items")
+                        .HasForeignKey("StockTransferId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("InventoryAPI.Models.Warehouse", "Warehouse")
+                        .WithMany()
+                        .HasForeignKey("WarehouseId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("FinalProduct");
+
+                    b.Navigation("Product");
+
+                    b.Navigation("StockTransfer");
+
+                    b.Navigation("Warehouse");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.Permission", b =>
+                {
+                    b.Navigation("RolePermissions");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.Role", b =>
+                {
+                    b.Navigation("RolePermissions");
+
+                    b.Navigation("Users");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Auth.User", b =>
+                {
+                    b.Navigation("RefreshTokens");
+
+                    b.Navigation("Sessions");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.Category", b =>
@@ -1035,11 +3485,42 @@ namespace InventoryAPI.Migrations
                     b.Navigation("StockOutVouchers");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.CustomerTechnicalSpecification", b =>
+                {
+                    b.Navigation("AnswerHistory");
+
+                    b.Navigation("Attachments");
+
+                    b.Navigation("Notes");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.FinalProduct", b =>
                 {
                     b.Navigation("Components");
 
                     b.Navigation("IndirectCosts");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.FurnitureDeliveryVoucher", b =>
+                {
+                    b.Navigation("Items");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaintenanceMachine", b =>
+                {
+                    b.Navigation("PreventiveTasks");
+
+                    b.Navigation("WorkOrders");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.MaterialIssue", b =>
+                {
+                    b.Navigation("Lines");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.OperationCost", b =>
+                {
+                    b.Navigation("Items");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.OperationOrders", b =>
@@ -1054,9 +3535,26 @@ namespace InventoryAPI.Migrations
                     b.Navigation("Items");
                 });
 
+            modelBuilder.Entity("InventoryAPI.Models.Quotation", b =>
+                {
+                    b.Navigation("Lines");
+
+                    b.Navigation("PaymentReceipt");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.SalesDepartment", b =>
+                {
+                    b.Navigation("Children");
+                });
+
             modelBuilder.Entity("InventoryAPI.Models.SalesOrder", b =>
                 {
                     b.Navigation("Items");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.Salesman", b =>
+                {
+                    b.Navigation("Reviews");
                 });
 
             modelBuilder.Entity("InventoryAPI.Models.StockInVoucher", b =>
@@ -1069,11 +3567,6 @@ namespace InventoryAPI.Migrations
                     b.Navigation("Items");
                 });
 
-            modelBuilder.Entity("InventoryAPI.Models.StockTransfer", b =>
-                {
-                    b.Navigation("Items");
-                });
-
             modelBuilder.Entity("InventoryAPI.Models.Supplier", b =>
                 {
                     b.Navigation("StockInVouchers");
@@ -1082,6 +3575,16 @@ namespace InventoryAPI.Migrations
             modelBuilder.Entity("InventoryAPI.Models.Warehouse", b =>
                 {
                     b.Navigation("Stocks");
+                });
+
+            modelBuilder.Entity("InventoryAPI.Models.WebsiteProduct", b =>
+                {
+                    b.Navigation("GalleryImages");
+                });
+
+            modelBuilder.Entity("StockTransfer", b =>
+                {
+                    b.Navigation("Items");
                 });
 #pragma warning restore 612, 618
         }

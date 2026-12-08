@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>InventoryAPI</name>
+    </assembly>
+    <members>
+        <member name="M:InventoryAPI.Controllers.AuthController.Register(InventoryAPI.DTOs.Auth.RegisterDto)">
+            <summary>
+            تسجيل مستخدم جديد (المسؤول فقط)
+            </summary>
+        </member>
+        <member name="M:InventoryAPI.Controllers.AuthController.Login(InventoryAPI.DTOs.Auth.LoginDto)">
+            <summary>
+            تسجيل الدخول
+            </summary>
+        </member>
+        <member name="M:InventoryAPI.Controllers.AuthController.GetCurrentUser">
+            <summary>
+            الحصول على معلومات المستخدم الحالي
+            </summary>
+        </member>
+        <member name="T:InventoryAPI.EfMigrations.AutoFix_20260428">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.EfMigrations.AutoFix_20260428.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.EfMigrations.AutoFix_20260428.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InventoryAPI.EfMigrations.AutoFix_20260428.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="P:InventoryAPI.Models.MaterialIssueCreateDto.RequesterSignatureBase64">
+            <summary>
+            ممكن تبعتها DataURL أو base64 خام.
+            في الـ UPDATE لو بعتها "" => يمسح التوقيع
+            لو null => ما يغيرش التوقيع
+            </summary>
+        </member>
+        <member name="P:InventoryAPI.Models.MaterialIssueCreateDto.StoreKeeperSignatureBase64">
+            <summary>
+            ممكن تبعتها DataURL أو base64 خام.
+            في الـ UPDATE لو بعتها "" => يمسح التوقيع
+            لو null => ما يغيرش التوقيع
+            </summary>
+        </member>
+    </members>
+</doc>
